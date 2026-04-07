@@ -77,6 +77,7 @@
 - Panama, Finca Sophia, Geisha, Washed
 - Bolibia, Agrutakesi, Geisha, Washed
 - Colombia, Inmaculada, Eugenoides, Anaerobic Natural
+- Colombia, Inmaculada, Laurina（感想は普通・農園名と価格に対しコスパ悪い印象）
 - Ethiopia, Gesha Village Auction 2022 #1 Narsha, geisha1931 Honey
 - Panama, Hartmann, Geisha, Washed
 - Panama, Hartmann, Geisha, Cold Fermentation Carbonic Maceration
@@ -180,6 +181,28 @@
 - Selvalay Owners Reserve Ram
 - Mitosaya Pastiche Pastis
 
+
+## 自覚的な嗜好メモ
+
+### Coffee
+- 抽出条件：Pour over・コーノ名門ドリッパー・粗め粒度・86℃・brew ratio 1:12.5・流出速度は遅めに維持
+- アシディティとスイートネスはレモンキャンディ系が好み
+    - レモングラスのようなよりハーバルな方向になるとストライクゾーンからずれる
+- クリーンカップでありながら、粘性を感じるタクタイルや余韻を求める
+- 嫌気発酵の味はモノによる
+    - わざとらしいインフューズ系（果物や香辛料を発酵槽に加える手法）は忌避感を覚える
+    - 嫌気性発酵によく感じる余韻の短さは気になる
+
+### Spirits（ジン・ウイスキー・ラム）
+- スピリッツグラスでストレートで飲む
+
+### White Wine
+- 酸は鋭くない方が良い
+- 粘性を感じるものが好み
+
+### 料理
+- ハーブ・スパイスを効かせたものを好みがち
+    - 例：豚の角煮は紹興酒と八角を効かせたものが好み
 
 ## 苦手
 
