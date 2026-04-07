@@ -1,0 +1,51 @@
+{
+    "name": "preference",
+    "image": "mcr.microsoft.com/devcontainers/base:trixie",
+    "containerEnv": {
+        "CLAUDE_CONFIG_DIR": "/home/vscode/.claude"
+    },
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {
+            "configureZshAsDefaultShell": true,
+            "installZsh": "true",
+            "installOhMyZsh": "true",
+            "installOhMyZshConfig": "true"
+        },
+        "ghcr.io/devcontainers/features/node:1": { },
+        "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": { }
+    },
+    "runArgs": [ "--init", "--rm" ],
+    "containerUser": "vscode",
+    "remoteUser": "vscode",
+    "updateRemoteUserUID": true,
+    "customizations": {
+        "vscode": {
+            "settings": {
+                // Util
+                "editor.tabSize": 4,
+                "editor.formatOnSave": false,
+                "debug.inlineValues": "auto",
+                "zenMode.hideLineNumbers": false,
+                "git-graph.dialog.merge.noFastForward": false,
+                "git-graph.dialog.rebase.launchInteractiveRebase": false,
+                "git-graph.dialog.rebase.ignoreDate": false,
+                "git-graph.repository.fetchAndPrune": true,
+                "files.eol": "\n",
+                // Json
+                "[json][jsonc]": {
+                    "editor.formatOnSave": true,
+                    "editor.defaultFormatter": "esbenp.prettier-vscode"
+                },
+                "prettier.tabWidth": 4
+            },
+            "extensions": [
+                "mhutchie.git-graph",
+                "oderwat.indent-rainbow",
+                "-dbaeumer.vscode-eslint"
+            ]
+        }
+    },
+    "mounts": [
+        "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind"
+    ]
+}
